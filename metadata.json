@@ -1,0 +1,6 @@
+{
+  "name": "VoltLab",
+  "description": "Nettleserbasert Web Bluetooth-verktøy for elsparkesykkel-diagnostikk, SHFW-profilkonfigurasjon og lokal firmware-inspeksjon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
